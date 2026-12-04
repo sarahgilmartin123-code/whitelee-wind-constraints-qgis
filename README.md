@@ -1,6 +1,4 @@
 # Constraint mapping for onshore wind at Whitelee, south of Glasgow
-(write-up in progress)
-
 Constraint mapping for onshore wind at Whitelee, south of Glasgow. Used QGIS to identify constraint-free land and calculated summary statistics using PyQGIS and Excel. This is a simplified, independent study, not a real planning assessment, and has no affiliation with organisations whose data I used. 
 ## Background
 The Scottish Government's ambition for installed capacity of onshore wind in Scotland has been set to at least 20 GW by 2030 (Scottish Government, 2022). This was set out in the Onshore Wind Policy Statement 2022, which also stressed the importance of developments that preserve the natural environment. Locational constraint mapping can be used to address both of these ambitions. 
@@ -22,7 +20,6 @@ Open data was combined in QGIS to create a locational constraint layer to identi
 - A metre-based CRS was essential for creating buffer distances and area calculations. 
 
 ### 2. Data Preparation
-
 The table below displays the datasets used and how each was prepared.
 
 | Dataset | Clipped to (tool) | Other preparation |
