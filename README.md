@@ -275,7 +275,7 @@ The table below displays the constrained patches of land identified from the con
 
 *Map displaying the constraint count across the study area from 0 (constraint-free) to 5 (5 constraints). Number of overlapping constraints: Derived from: Derived from: OS OpenMap Local, OS Open Roads and OS Terrain 50: Contains OS data © Crown copyright and database right 2026 (OS OpenData). NatureScot (SNH) SSSIs and SPAs: Copyright Scottish Natural Heritage. Contains Ordnance Survey data © Crown copyright and database right (2022, 2023). Available under the Open Government Licence v3.0. Carbon and Peatland 2016 map, © SNH and JHI. Map produced by SNH using data from the James Hutton Institute, used with permission, all rights reserved. Non-Commercial Government Licence, v2.0.*
 
-![Constriant-free areas and existing turbines](maps/map2_map2_constraint_free_turbines.png)
+![Constraint-free areas and existing turbines](maps/map2_constraint_free_turbines.png)
 
 *Map displayed the constraint-free land amongst existing turbines within the study area. Existing turbines: © OpenStreetMap contributors, openstreetmap.org/copyright. Constraint-free areas: Derived from: OS OpenMap Local, OS Open Roads and OS Terrain 50: Contains OS data © Crown copyright and database right 2026 (OS OpenData). NatureScot (SNH) SSSIs and SPAs: Copyright Scottish Natural Heritage. Contains Ordnance Survey data © Crown copyright and database right (2022, 2023). Available under the Open Government Licence v3.0. Carbon and Peatland 2016 map, © SNH and JHI. Map produced by SNH using data from the James Hutton Institute, used with permission, all rights reserved. Non-Commercial Government Licence, v2.0.
 
