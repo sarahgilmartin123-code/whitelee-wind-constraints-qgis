@@ -293,7 +293,7 @@ Only 2.63% of the study area was found to be constraint-free, covering 10.53 km2
 
 ## Conclusion
 
-In conclusion, constraint-free land for wind farm development at Whitelee, south of Glasgow, was identified. None of the constraint-free patches of land met the minimum site size that was required. Future improvements could include use of more lenient criteria for buffer distances, as a precautionary approach was used for several constraints, use of datasets with information regarding building use and other locational constraints like wind speed.
+In conclusion, constraint-free land for wind farm development at Whitelee, south of Glasgow, was identified, however, none of the constraint-free land met the minimum site size that was required. Future improvements could include use of more lenient criteria for buffer distances, as a precautionary approach was used for several constraints, use of datasets with information regarding building use and other locational constraints like wind speed.
 
 
 
