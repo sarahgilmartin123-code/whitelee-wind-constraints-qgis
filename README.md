@@ -255,6 +255,17 @@ This suggests the usable land consists of many small patches, in contrast to the
 
 The values were produced by the [site_summary.py](scripts/site_summary.py) script, which can be run in the Python Console in QGIS. The largest constraint-free patch made up 47.79% of the 2.49 km<sup>2</sup> minimum site size target, which was calculated from the output above.
 
+### Constrained land 
+
+| fid | Area (km<sup>2</sup>) | 
+|---|---|
+| 14 | 0.0025 |
+| 81 | 0.0025 |
+| 87 | 0.0075 |
+| 233 | 0.0075 |
+| 253 | 389.4525 |
+|Total | 389.4725 |
+
 ## Maps
 
  
