@@ -248,12 +248,12 @@ This suggests the usable land consists of many small patches, in contrast to the
 | Existing turbines in the study area | 283 |
 | Total constraint-free land | 10.53 km² |
 | Candidate sites that are at least 2.49 km² | 0 |
-| Largest constraint-free site | 1.19 km² |
+| Largest constraint-free patch | 1.19 km² |
 | % of the study site that is constraint-free | 2.63% |
 | Existing turbines on constraint-free land | 9 |
 | % of the turbines in the study area on constraint-free land | 3.18% | 
 
-The values were produced by the [site_summary.py](scripts/site_summary.py) script, which can be run in the Python Console in QGIS.
+The values were produced by the [site_summary.py](scripts/site_summary.py) script, which can be run in the Python Console in QGIS. The largest constraint-free patch made up 47.79% of the 2.49 km<sup>2</sup> minimum site size target, which was calculated from the output above.
 
 ## Maps
 
